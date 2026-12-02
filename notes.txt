@@ -37,3 +37,335 @@ Elk Creek (NE) – carbonatite (Niobium-REE)	Tertiary carbonatite	P+P: 45.9 Mt
 Florida Phosphates (FL) – sedimentary phosphorite	Cretaceous to Miocene marine phosphate	N/A (byproduct potential)	Variable: hundreds to thousands ppm REE in phosphate; some outcrop >1% TREO	HREE-rich (e.g. Y,Dy); also U, Sr, Zr	Existing fertilizer mines (Bone Valley). Research suggests REEs easily leached from apatite. Commercial recovery not yet realized. Phosphogypsum (waste stacks) also REE-rich.
 Heavy Sands (Atlantic/Gulf) – placer monazite	Coastal strandlines	N/A (discontinuous placer)	Monazite: 20–35% TREO (mostly LREE), xenotime ~10% TREO (HREE)	Ce, La dominate; minor Y–Dy from monazite/xenotime	Historical Ti/Zr sand mining (now defunct). Reconnaissance suggests significant monazite reserves, but no current extraction.  Potential future source of HREE.
 Utah Halloysite Clays (UT) – volcanic ash clays	Miocene-Pliocene altered ash (halloysite)	N/A (early stage)	“One of largest” REE clay occurrences in US (company claim)	Mixed REEs (significant Nd, Dy); also Li, Ga, Ge	Exploration (Ionic MT). Bulk mining proposed; simple leaching. Analogous to clay-hosted deposits elsewhere. Confidence low (data from press release).
+
+American Rare Earth Elements (REE): Deposits,
+Geology, and Hotspots
+Executive Summary: The United States hosts a diverse range of REE occurrences – from world-class
+carbonatite and alkaline deposits to sedimentary phosphates and heavy-mineral sands – but
+concentrated, mineable REE deposits are rare【89†L21-L29】【86†L43-L50】. Major known deposits
+include the Mountain Pass carbonatite (California), Round Top volcanic rhyolite (Texas), Bear Lodge
+carbonatite/alkaline complex (Wyoming), Bokan peralkaline granite (Alaska), and Elk Creek carbonatite
+(Nebraska). Emerging targets include Utah halloysite clay deposits and U.S. phosphate rocks (Florida,
+Idaho, etc.), both unusually rich in heavy REEs【79†L64-L72】【81†L15-L24】. We rank hotspots by
+region (Tables below) according to geologic promise and data quality, noting that proven resources
+(Mountain Pass, Elk Creek) earn high confidence while speculative targets (clays, heavy sands) are lower
+confidence. Key findings:
+• Mountain Pass, CA: Largest US deposit. A 1.4 Ga bastnäsite carbonatite (~18.9 Mt @ 7.06% REO
+【39†L178-L181】) with ~1.36 Mt contained REO; produced 43,000 t REO in 2021【47†L17-L20】.
+Well studied (USGS data) and actively mined for LREEs.
+• Round Top, TX: Massive HREE rhyolite. A Miocene (36 Ma) peraluminous rhyolite laccolith (~1.6 Gt)
+averaging ~500 ppm TREO【24†L142-L150】, with ~430 kt contained REO inferred【24†L142-
+L150】. Unusual enrichment in Y–HREE (72% of REE)【24†L147-L150】 and associated Be, Li, U,
+Th【24†L147-L154】. Proposed heap-acid leach extraction; still in exploration.
+• Bear Lodge, WY: Large disseminated REE–Th resource. Tertiary alkaline–carbonatite intrusions
+with multiple zones (Bull Hill, Whitetail, Sheep Creek). 2014 estimates: M&I ~16.3 Mt @ 3.05%
+TREO, Proven+Probable ~14.2 Mt @ 2.78%【65†L3303-L3308】. Co-rich in Nd–Pr (magnet REEs)
+and contains significant thorium【86†L43-L50】【65†L3303-L3308】. Advanced NI43‑101 studies
+and proposed concentrator at Upton, WY.
+• Bokan (Dotson-Ridge), AK: Heavy-REE granite. Peralkaline granite/aplite hosted xenotime. 2026
+M+I ~4.17 Mt @ ~0.59% TREO (∼0.22% HREO), Inferred ~0.98 Mt @ 0.57%【31†L181-L189】.
+HREEs (Dy–Y) comprise ~35–40% of TREO【31†L181-L189】. Open at depth, low overburden.
+Heavy Th/U content requires radioactivity management.
+• Elk Creek, NE (Niobium–REE): Carbonatite with niobium–REE–titanium–scandium.
+Proven+Probable reserves ~45.9 Mt @ ~0.34% TREO【71†L230-L238】 (mostly LREE Nd–Pr),
+containing ~146 kt TREO. Very large tonnage, low grade, but already permitted for niobium/Sc
+production. REE will be byproduct concentrates.
+• Phosphates (FL, ID, NC, UT): Sedimentary phosphorite deposits (e.g. Florida’s Bone Valley,
+Idaho’s Phosphoria) contain unusually high HREE content. USGS found 23 U.S. phosphorites
+“significantly enriched in REEs”【81†L15-L24】, easily leachable, potentially “dwarfing the world’s
+richest REE deposits” in HREE endowment. These deposits (currently mined for fertilizer P) offer a
+by-product source of Y–HREEs【81†L15-L24】【79†L64-L72】. Extraction would target apatite
+followed by acid leaching. This is a promising urban mining approach via existing phosphate
+processing.
+• Heavy-Mineral Sands (Gulf/Atlantic Coasts): Monazite–xenotime in coastal sands (Florida,
+Georgia, Carolinas). These are largely unexploited in the US. Heavy sands may contain ~50%+
+REO in monazite concentrates (with >20% HREO). Exploration has been limited; they represent a
+dispersed low-tonnage source.
+1• Utah Halloysite Clays: Very recent discovery. Clay ridges (Silicon Ridge, UT) host halloysite with
+adsorbed REEs (source volcanic ash). Initial claims describe one of the largest REE clay deposits in
+the US【85†L40-L49】. Deposits are amenable to simple mining and have a mix of critical
+elements (REEs, Ga, Ge, Li). Still at pre-resource stage – high uncertainty.
+• Other Occurrences: Minor showings (Mount Prindle syenite, AK; Browns Butte, WY; various
+carbonatites in midcontinent; small skarn/pegmatite zones) are known but unquantified. USGS
+data catalog >200 REE occurrences【89†L13-L21】, most too low-grade/small to be economic.
+Each hotspot is ranked by data quality and potential in the table below. Established resources (high
+confidence, “A” grade) include Mountain Pass and Elk Creek (measured reserves reported). Advanced
+projects (B) include Bear Lodge and Bokan with NI43-101 studies. Conceptual targets (C) include
+phosphate by-products and clay deposits, where geology is promising but drilling is scant. All estimates
+and grades are cut-off-dependent and variable; we emphasize uncertainty where data are weak. The
+analyses below draw on USGS reports, state surveys, peer-reviewed papers, and company data
+【47†L17-L20】【24†L142-L150】【65†L3303-L3308】【31†L181-L189】【81†L15-L24】.
+Table 1. Selected US REE Deposits and Projects (tonnage, grade, ore types, key elements). “TREO” = total
+rare-earth oxides; “HREO” includes Eu–Lu+Y.
+| Deposit/Project (State) | Host Rock & Type | Resources/Reserves (metric) | Grade (TREO) | Key
+REE+Others | Status/Notes | |:--|:--|:--|:--|:--|:--| | Mountain Pass (CA) – bastnäsite carbonatite
+【39†L170-L178】 | Proterozoic carbonatite | ~18.9 Mt @ 7.06% TREO (P+P, 3.83% cutoff)【39†L178-
+L181】 | 8–12% REO (bastnäsite)【39†L170-L178】 | LREE-dominated (La, Ce, Nd, Pr), minor Sm–Eu; co-
+products: barite, calcite; minor Th/U | Operating mine (MP Materials); existing mill; export of mixed REE
+carbonates; DoD-funded heavy REE restart. | | Round Top (TX) – peraluminous rhyolite【24†L142-L150】
+| Miocene laccolith | 430,000 t REO contained (drilled portion)【24†L142-L150】 (~500 ppm REE in
+1.6 Gt) | ~0.05% TREO bulk; 72% of which are HREEs (Y, Dy, Tb)【24†L147-L150】 | HREE-enriched (Y,
+Dy), also Be, Li, Sn, U, Th【24†L147-L154】 | Exploration stage; proposed open-pit + heap-leach (dilute
+H₂SO₄)【24†L160-L169】. Grade remarkably uniform【24†L181-L189】. Access by road; txDOE/industry
+interest. | | Bear Lodge (WY) – alkaline–carbonatite complex | Laramide alkaline intrusions | M&I:
+16.3 Mt @ 3.05% TREO【65†L3303-L3308】<br>P+P: 14.2 Mt @ 2.78% (1.5% cutoff)【65†L3303-L3308】 |
+~3% TREO | Nd–Pr enriched (magnet group); also Sm, Eu, Tb; high Th (REE/Th ~27:1 in disseminated)
+【86†L43-L50】 | Advanced (Rare Element Resources). Pending FS/EIS (FAST-41). Planned concentrator
+in Upton, WY. Intrusion district with multiple zones (Bull Hill, Whitetail, Sheep Creek). | | Bokan (Dotson
+Ridge) (AK) – peralkaline granitic | Tertiary syenite–pegmatite | M: 0.80 Mt @ 0.60% TREO; I: 3.37 Mt @
+0.58%; Inf: 0.98 Mt @ 0.57%【31†L181-L189】 (0.4% cutoff) | 0.57–0.60% TREO (low-grade) | Heavy-
+dominated (35–40% HREEs, incl. Dy, Y); also Th, U, Zr | NI43-101 (Ucore, 2026). Open pit planned. High
+HREE ratio【31†L188-L192】. Infrastructure: nearby road/port; State support. | | Elk Creek (NE) –
+carbonatite (Niobium-REE) | Tertiary carbonatite | P+P: 45.9 Mt total (7.6 Mt Proven + 38.4 Mt Probable)
+【71†L212-L221】 | ~0.345% TREO (0.032% NdPrO)【71†L230-L238】 | Nd–Pr dominant (magnet REEs
+~2–3 kg/t), plus FeNb (0.76% Nb₂O₅), Ti (2.68% TiO₂), Sc (~70 ppm) | Under development (Niocorp);
+underground mine. Rare Earth product suite included in 2026 TR. FeNb (ferroniobium) is main product;
+REEs recovered by concentrate refining. | | Florida Phosphates (FL) – sedimentary phosphorite【81†L15-
+L24】 | Cretaceous to Miocene marine phosphate | N/A (byproduct potential) | Variable: hundreds to
+thousands ppm REE in phosphate; some outcrop >1% TREO | HREE-rich (e.g. Y,Dy); also U, Sr, Zr |
+Existing fertilizer mines (Bone Valley). Research suggests REEs easily leached from apatite【81†L15-
+L24】. Commercial recovery not yet realized. Phosphogypsum (waste stacks) also REE-rich. | | Heavy
+Sands (Atlantic/Gulf) – placer monazite | Coastal strandlines | N/A (discontinuous placer) | Monazite:
+20–35% TREO (mostly LREE), xenotime ~10% TREO (HREE) | Ce, La dominate; minor Y–Dy from
+monazite/xenotime | Historical Ti/Zr sand mining (now defunct). Reconnaissance suggests significant
+monazite reserves, but no current extraction. Potential future source of HREE. | | Utah Halloysite Clays
+(UT) – volcanic ash clays【85†L40-L49】 | Miocene-Pliocene altered ash (halloysite) | N/A (early stage) |
+2“One of largest” REE clay occurrences in US (company claim)【85†L40-L49】 | Mixed REEs (significant
+Nd, Dy); also Li, Ga, Ge | Exploration (Ionic MT). Bulk mining proposed; simple leaching. Analogous to
+clay-hosted deposits elsewhere. Confidence low (data from press release). |
+Data sources: U.S. Geological Survey (USGS) publications【47†L17-L20】【86†L43-L50】, Mineral
+Commodity Summaries【47†L17-L20】, academic studies【24†L142-L150】【81†L15-L24】, and
+company reports【71†L230-L238】【31†L181-L189】. Cutoff grades vary by study; TREO = total REO
+including Y.
+Geological Settings & Exploration Signatures
+• Carbonatite and Alkaline Intrusions: Many major REE deposits in the U.S. are associated with
+deep-seated, silica-undersaturated magmatism. Carbonatites (calcium-carbonate igneous
+bodies) host bastnäsite at Mountain Pass (1.4 Ga, Precambrian basement)【39†L170-L178】 and
+Laknar-type carbonatites at Elk Creek. Alkaline complexes (nepheline syenite, syenite) at Bear
+Lodge (67–43 Ma alkaline plutons/dykes)【65†L3303-L3308】 and Mount Prindle, AK (Tertiary
+syenite【82†L7-L13】) carry disseminated monazite–bastnäsite-bearing alteration. These
+settings show geochemical signatures of high REE + Th + Nb, Zr, and other incompatibles.
+Radiometric surveys (Th/U) often highlight them (e.g. Bear Lodge thorium zones【86†L43-L50】).
+Geophysical clues include magmatic intrusions (gravity highs) and conductivity contrasts if
+abundant iron carbonate (e.g. low resistivity at MP carbonatite).
+• Peralkaline Rhyolites: Round Top is a peraluminous rhyolite laccolith enriched in Y–HREE
+【24†L142-L150】. It shows strong negative Eu anomaly, high silica, and high Al (peraluminous).
+Geochemically, it is enriched in HFSE (U, Th, Nb, Ta, Be) and LILE (Cs, Rb). Its spectrum would
+have distinctive spectral absorption of REE-fluorite minerals (yttrofluorite).
+• Clay-Host (Halloysite): The Utah deposits (Silicon Ridge) formed by hydrothermal alteration of
+volcanic ash to halloysite. Geologically, they are mapped as altered ash-flow tuffs (Middle
+Miocene). Geophysically, they may be mapped by low resistivity and distinctive mineral spectra
+(halloysite, kaolinite). The NASA imaging-spectrometer work (GEMx) aims to map halloysite-rich
+clays from airborne hyperspectral data【90†L48-L57】.
+• Sedimentary Phosphorites: Florida–Utah–Idaho phosphorites are marine sediments rich in
+apatite. Apatite grains incorporate REEs in lattice. These deposits show elevated REE (especially
+heavy fraction) plus high P₂O₅, Sr, U. They are typically radioactive (Ra-decay). Geochem: low Th/U
+ratio, moderate Th. They may be detected via phosphorous or uranium anomalies in exploration.
+USGS notes some phosphate REE contents exceed any known REE deposit【81†L15-L24】.
+• Placer (Heavy Sands): Monazite/xenotime in beach sands (Laurens, Coast Plain) are weathered
+and concentrated heavy minerals. Geochemical signature: high Th+U, very high radiometric
+response; also high Zr (zircon) and Ti (ilmenite). Geophysically, often strong natural gamma-ray
+from Th. A simple heavy-mineral survey or gravity separation study can identify thick zones. This
+is a historically recognized Cretaceous source (e.g. the Georgia Buck Creek deposits).
+• Alteration Patterns: Hydrothermal alteration (e.g. at Bear Lodge, incipient fenitization) often
+yields Na-K metasomatism around alkaline intrusions. At Round Top, pervasive silica alteration
+and disseminated fluorite/oxygen-rich assemblages exist. Bulk geochemistry anomalies
+(normalized REE patterns) can guide drilling.
+Prospective ground often shows geochemical anomalies: e.g. stream sediments high in Ce or Nb for
+carbonatites, high Y/ΣREE for many deposits, or high Th/Y (monazite-rich). No single pathfinder
+element is unique, but heavy REEs (Dy, Tb, Y) relative to light (Ce, La) can highlight HREE-enriched types
+(Round Top, Bokan, phosphates【24†L142-L150】【79†L64-L72】).
+3Regional Hotspot Ranking
+We rank hotspots (by region/state) on geologic promise and existing data (Table 2). Each is graded by
+confidence: “High” (well-defined resource, measured reserves/data), “Medium” (advanced project or
+resource estimate), or “Low” (conceptual/sparsely drilled). Established mines (Mountain Pass) or
+NI‑43‑101 projects (Bear Lodge, Elk Creek) are high-confidence. Phosphate/placer targets and newly
+discovered clays are speculative.
+Table 2. Hotspot regions for U.S. REEs, by state/region. (Confidence: High/Med/Low.)
+Rank
+1
+2
+Region/State
+California (SW
+CA)
+Texas (W Texas)
+Key Deposit(s)
+Setting/Notes
+Precambrian carbonatite
+(1.4 Ga). Largest US REE deposit
+Mountain Pass
+【47†L17-L20】. Bastnäsite.
+Infrastructure & mill in place.
+Miocene peralkaline rhyolite
+(36 Ma). Massive exposed stock,
+Round Top
+500 ppm REE【24†L142-L150】,
+HREE-rich. Unmined.
+Confidence
+High
+Med
+Laramide alkaline/carbonatite
+3
+4
+5
+6
+7
+Wyoming (NE
+WY/SD)Bear Lodge
+(Whitetail Ridge)
+AlaskaBokan-Dotson
+Ridge
+Nebraska/North
+PlainsElk Creek
+Florida / SE
+CoastalBone Valley (FL)
+phosphates;
+Coastal mineral
+sands
+Utah (UT Lake
+region)
+complex. 18 Mt @ 3.05% (M&I)
+【65†L3303-L3308】. Large Nd–
+Pr+Tb resource. Forest land
+(NEPA).
+Tertiary syenite (peralkaline).
+Heavy-REE xenotime. ~4.17 Mt
+@0.59% TREO【31†L181-L189】.
+Federal/state permitting.
+Tertiary carbonatite (niobium-
+REE). 45.9 Mt @0.34% TREO
+【71†L212-L221】 (mostly Nd-
+Pr). Underground mine planned.
+High
+Med
+High
+Cretaceous phosphorites
+enriched in HREE【81†L15-
+L24】; monazite placer sands.
+Large phosphate reserves; new
+processing.
+Miocene altered ash (halloysite +
+REE adsorb). Company reports
+Halloysite clays
+(Silicon Ridge)
+“huge” REE clays【85†L40-L49】.
+Early stage discovery.
+4
+Med
+LowRank
+Region/State
+Key Deposit(s)
+8Idaho / Rocky
+MtnPhosphoria, Lemhi
+(ID/UT)
+9Other
+(Appalachians,
+etc.)No large deposits
+known
+Setting/Notes
+Confidence
+Permian phosphorite
+(Phosphoria Fm.) with very high
+HREE【81†L15-L24】. By-product
+potential at existing phosphate
+plants.
+Small historical REE occurrences
+in Appalachian-coal ash,
+pegmatites, or Paleozoic rocks.
+Very speculative.
+Med
+Low
+Ranking rationale: California’s Mountain Pass is the only producing mine and highest confidence.
+Wyoming’s Bear Lodge and Nebraska’s Elk Creek have NI43‑101 M&I resources (high confidence).
+Alaska’s Bokan has significant resources (medium confidence pending feasibility). Phosphates and clays
+span wide areas, so rank separately (Florida SE high tonnage but as byproduct; Utah clays very new,
+speculative). Appalachian/other ancient terrains contain trace REE (monazite in heavy sands or coals)
+but no defined resources, thus low confidence.
+Mineralogy, Processing, and Constraints
+• Mineralogy: US deposits span minerals: Bastnäsite (carbonate-fluoride; MP, Elk Creek) and
+monazite (phosphate; Bear Lodge, sands) dominate LREEs; xenotime (Y-phosphate) and
+yttrofluorite (Y-fluoride at Round Top) carry HREEs. Round Top’s REEs occur in yttrofluorite,
+dissolvable by dilute sulfuric acid【24†L160-L169】. Bokan’s HREEs occur in Gd/Eu-rich xenotime.
+Rarely, REE carbonates (ancylite) or silicates (allanite) appear in pegmatitic zones. U.S. monazite
+often contains Th (up to ~1–2% ThO₂【86†L53-L60】), meaning some deposits carry radioactive
+waste (Bear Lodge, coastal sands, phosphogypsum).
+• Metallurgy: Bastnäsite ores (MP) are processed by flotation and acid leach (HCl or H₂SO₄) to
+produce mixed REE concentrates【39†L178-L181】. The Mountain Pass plant uses froth flotation
+and chemical separation to yield REE carbonate/oxides. Bear Lodge (silicate-bearing) uses a
+preconcentrator (“PUG”) to upgrade REE, then H₂SO₄ leach. Round Top’s Y-fluorite is amenable to
+heap leach (lab tests ~90% recovery【24†L166-L174】). Clays would use caustic or acid digestion.
+Florida phosphate REEs could be extracted by acid leach of apatite/concentrates【81†L15-L24】
+(already high recovery in bench tests). Processing complexity is medium: many ores require
+sophisticated solvent extraction to separate individual REEs (especially Nd/Pr from Sm/Dy) and
+manage Th/U. The co-products (e.g. Ce from MP) have value: MP historically recovered Ce
+concentrate.
+• Grades & Tonnes: Table 1 summarizes tonnage/grades. Mountain Pass stands out at ~8% REO;
+most others are 0.5–3% TREO. The heavy (HREE) fraction varies: ~72% at Round Top, ~35–40% at
+Bokan, ~20–30% at Bear Lodge, <10% at Elk Creek. Industrial benchmarks: 1% TREO is
+considered viable for open-pit (if enriched in valuable REEs); placer monazite may be up to 20%
+TREO but low tonnage.
+• Infrastructure & Ownership: Most deposits are on a mix of Federal (BLM, USFS), State, and
+private land. Mountain Pass is private, adjacent BLM. Bear Lodge is on USFS land (Crook County,
+WY); Bokan mostly private and State of AK land (via lease). New Mexico and TX minerals on State
+trusts or private ranch land. Infrastructure varies: MP has a mill and power; Bear Lodge is
+remote but near Upton (new mill site); Round Top is road-accessible but in desert; Florida
+phosphates have rail and ports; Utah clays are near rail/power. Land-use conflicts (water rights,
+grazing, environmental) are significant hurdles, especially for new mines.
+5• Environmental & Permitting: REE ores often contain radioactive elements (Th, U) – e.g. Beach
+sands and MP monazite have high Th; these must be managed (mine dewatering, waste
+disposal). Acid leaching (MP, Round Top) can produce acid rock drainage if not well contained.
+Bear Lodge must manage Th tailings (NORM disposal). Phosphate REE recovery would involve
+handling of phosphogypsum (already radioactive waste). Many sites are in semi-arid or forested
+areas, raising concerns about water use and habitat disturbance. Federal permitting (NEPA) is in
+progress for Bear Lodge and Round Top; Bokan has State EIS underway. The IRA and DOE are
+funding some projects (e.g. refinery) to ease economics.
+• Economics & Supply Chain: US projects are incentivized by strategic need (DoD critical minerals
+program). Heavy REE projects (Round Top, Bokan, clays, phosphates) target the highest-value
+elements (Nd, Dy, Tb, Y). However, none of the US deposits can compete on cost with existing
+Chinese production (which benefits from larger scale and low regulations). Transportation and
+power costs vary widely; domestic separation facilities are lacking (one is being built in LA). A
+common theme: REE are always co-products (e.g. Niobium at Elk Creek, Phosphate at Florida);
+standalone REE mining is risky. Market viability depends on co-product credits or government
+support.
+Geopolitical Relevance: These deposits collectively can reduce U.S. import reliance (currently >80% for
+most REEs【79†L32-L39】). Notably, Florida phosphates alone could potentially meet ~50% of US
+demand for many REEs【79†L53-L61】. However, none can entirely supplant Chinese supply short-term.
+Emphasis is on diversification: e.g. extracting REEs from existing operations (phosphates, Niobium
+mines) and developing multiple small/medium sources rather than one large one.
+Confidence and Uncertainties
+Our assessment explicitly grades confidence in each hotspot and parameter:
+• High Confidence: Mountain Pass, Elk Creek, Bear Lodge – well-documented by USGS/state surveys
+and NI43-101 reports【39†L178-L181】【65†L3303-L3308】. Grades/tonnages are based on
+published reserves/resources.
+• Medium Confidence: Round Top and Bokan – data are from academic (Round Top) or company
+(Ucore) reports【24†L142-L150】【31†L181-L189】. Known geochemistry and partial resource
+data are reliable, but full reserves are pending. Florida phosphates also medium (USGS studied,
+but economic extraction not proven).
+• Low Confidence: Utah clays and beach sands – only recent discovery news or preliminary assays
+【85†L40-L49】. Geological analogies suggest promise, but no formal drilling data published.
+Many other occurrences (Appalachia, old prospects) are purely speculative.
+Uncertainties & Data Gaps: Many potential targets lack systematic exploration. For example,
+phosphate REEs: while geochemical surveys are positive【81†L15-L24】, little is published on actual
+grades by mine zone. Halloysite clays: discovery is <1 year old; absent rigorous drilling data, the claim
+“largest deposit”【85†L40-L49】 is unverified. Heavy sands: no modern resource estimate exists for
+U.S. monazite zones – we rely on archival data (1950s) and analogies. Geophysical exploration (airborne
+LiDAR/spectroscopy【90†L48-L57】) could identify buried resources. For all deposits, recoverability is
+unproven: e.g. leach chemistries for some ores (Bear Lodge silicates, Florida apatite) require pilot tests.
+To progress, next steps include: targeted geologic mapping and drilling at priority underexplored areas
+(UT clays, FL phosphorite, Pacific NW coasts), metallurgical testwork on phosphate and clay ores, and
+integrated modeling of district-scale targets (combining USGS databases【89†L13-L21】, state
+geochemistry, and airborne data【90†L48-L57】). All reported grades and resources here must be
+treated as preliminary until verified by new field campaigns.
+6Conclusion: The United States holds a geologically diverse suite of REE resources – from world-class
+mines to widespread low-grade occurrences. While no single US deposit can immediately replace
+foreign supply, multiple sources (especially co-products and by-product streams) can collectively
+improve self-sufficiency. Our ranked hotspot list and associated data synthesis provide a roadmap for
+further exploration and investment, highlighting both well-characterized and frontier targets. Careful
+attention to grade variability, extractability, and environmental stewardship is essential to avoid
+overpromising speculative “potential” as if it were proven reserves.
+Sources: Authoritative geological and industry publications and datasets were used throughout: USGS
+fact sheets and data releases【47†L17-L20】【81†L15-L24】【86†L43-L50】【89†L21-L29】, Mineral
+Commodity Summaries【47†L17-L20】, peer-reviewed papers【24†L142-L150】, and company
+technical disclosures (Bokan, Round Top, Elk Creek)【31†L181-L189】【71†L230-L238】. All figures and
+statements are cited above by connected sources.
+7
