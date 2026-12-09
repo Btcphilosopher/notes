@@ -8,3 +8,74 @@ https://drive.google.com/file/d/1dERk9yb2fi1GatHOS2868Wf0IYlc5DjQ/view?usp=shari
 https://drive.google.com/file/d/1iJ25LA7lx6zTswz116Un2LAviSh-9AD8/view?usp=sharing
 
 did somebody short META?
+
+
+None selected
+
+Skip to content
+Using Gmail with screen readers
+in:sent 
+3 of 5
+OmniMessage
+
+Tom Ford <tom.s.ford1987@gmail.com>
+Tue 8 Dec, 11:46 (1 day ago)
+to investor
+
+Dear Meta Product Development Team,
+
+I am writing to introduce a messaging concept called **OmniMessage**, which I believe could present an interesting opportunity for Meta and the future development of WhatsApp.
+
+The central idea is relatively simple: imagine WhatsApp, but with the ability to bring conversations from multiple messaging platforms into one unified chat interface.
+
+**The concept**
+
+OmniMessage is designed around a familiar WhatsApp-style messaging experience, allowing users to communicate through a single application while connecting their existing messaging accounts.
+
+Rather than switching between WhatsApp, Instagram, Messenger, Telegram, SMS, email and other communication services, users would have one consolidated inbox and contact list.
+
+The proposed functionality includes:
+
+- **Unified conversations:** Pull messages from different messaging platforms into one centralised chat environment.
+- **Cross-platform contacts:** Bring conversations with the same person together, even when they communicate through different applications.
+- **Familiar WhatsApp-style interface:** Retain the simplicity of conventional messaging, rather than introducing an unnecessarily complicated communications dashboard.
+- **Cross-platform search:** Search across connected conversations to find previous messages, information, addresses, attachments and discussions.
+- **AI-powered intelligence:** Summarise conversations, identify outstanding tasks, retrieve information from previous chats and suggest contextual replies.
+- **Unified notifications:** Manage incoming communications from multiple services without constantly switching applications.
+
+**Why I think this could interest Meta**
+
+WhatsApp has become one of the world's most important communication platforms. However, people's digital conversations remain fragmented across an increasingly large number of applications.
+
+I believe there is an opportunity for Meta to take a leading position in solving this problem.
+
+Rather than simply developing another messaging application, the opportunity would be to develop WhatsApp into a broader communications hub: the central place where people manage their digital conversations.
+
+This could strengthen WhatsApp's position as the default messaging environment while creating opportunities for AI integration, premium services and a more connected Meta ecosystem.
+
+**The project**
+
+I have developed an Android prototype under the name OmniMessage to demonstrate the concept and its potential functionality.
+
+The prototype explores the unified inbox, connected messaging accounts, conversation management, cross-platform contact organisation and an integrated AI intelligence layer.
+
+I appreciate that implementing this fully would require appropriate platform permissions, API agreements and cooperation with individual messaging providers. The intention is to build around authorised integrations rather than circumventing the security or privacy arrangements of existing platforms.
+
+**An opportunity to discuss**
+
+I would be interested to know whether Meta would consider reviewing the concept and exploring whether this functionality could have a place within the future development of WhatsApp or the wider Meta messaging ecosystem.
+
+I believe the underlying proposition is commercially interesting: one messaging application, one contact network and one conversation history, regardless of which platform the original message came from.
+
+Would someone within your product innovation, WhatsApp partnerships or business development teams be interested in discussing the concept?
+
+I would be happy to share the prototype and demonstrate the functionality.
+
+Kind regards,
+
+OmniMessage  
+Product Concept & Development
+
+
+
+
