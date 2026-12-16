@@ -185,3 +185,5 @@ long on sandisk - will do synthetic long software for tomomorow now
 how much is it going to cost to short berkshire class a?
 
 ndivia really is a big story. who is taking down the stock? how much money has been made on the short?
+
+the file strucutre doesn't always update when something new gets dropped in. ill work it out for the greek bank 
